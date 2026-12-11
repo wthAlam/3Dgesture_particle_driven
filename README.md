@@ -1,5 +1,5 @@
 # 3Dgesture_particle_driven
-# AetherFlow — 3D Hand-Tracked Particle Studio
+# 3D Hand-Tracked Particle Studio
 
 A real-time interactive 3D particle system built with **Three.js** and **MediaPipe Hands**. Morph up to 24,000 GPU-accelerated glowing particles across seven procedural 3D shapes, shift color palettes, and control expansion or orbit using live webcam hand gestures—or explore seamlessly with mouse, touch, and keyboard controls.
 
